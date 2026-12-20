@@ -8,31 +8,19 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 {
 "name": "Fancode Live Matches Data in Json",
 "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-"last update time": "10:20:44 AM 20-12-2026",
+"last update time": "03:51:45 PM 20-12-2026",
 "matches": [
 {
 "event_category": "Cricket",
-"match_id": 4251128,
-"title": "England vs South Africa (England tour of South Africa, 2026-27)",
-"match_name": "England vs South Africa",
-"event_name": "England tour of South Africa, 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
-"team_1": "England",
-"team_2": "South Africa",
+"match_id": 4250960,
+"title": "New Zealand vs Australia (New Zealand tour of Australia, 2026-27)",
+"match_name": "New Zealand vs Australia",
+"event_name": "New Zealand tour of Australia, 2026-27",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+"team_1": "New Zealand",
+"team_2": "Australia",
 "status": "PAUSED",
-"startTime": "01:30:00 PM 17-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251273,
-"title": "Perth Scorchers vs Hobart Hurricanes (Big Bash League, 2026-27)",
-"match_name": "Perth Scorchers vs Hobart Hurricanes",
-"event_name": "Big Bash League, 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251273_53175_SCO_HUR_fc-web_1797426127751.jpg",
-"team_1": "Perth Scorchers",
-"team_2": "Hobart Hurricanes",
-"status": "UPCOMING",
-"startTime": "01:45:00 PM 20-12-2026"
+"startTime": "06:00:00 AM 17-12-2026"
 },
 {
 "event_category": "Cricket",
@@ -57,54 +45,6 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Victoria Women",
 "status": "UPCOMING",
 "startTime": "05:00:00 AM 21-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251112,
-"title": "IAS Invincibles vs Mustafa Fragrance House Strikers (Oman D20 2026)",
-"match_name": "IAS Invincibles vs Mustafa Fragrance House Strikers",
-"event_name": "Oman D20 2026",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251092_53163_IAI_MFR_fc-web.jpg",
-"team_1": "IAS Invincibles",
-"team_2": "Mustafa Fragrance House Strikers",
-"status": "UPCOMING",
-"startTime": "11:30:00 AM 20-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251682,
-"title": "Philippines vs Singapore (Thailand T20I Invitational 2026)",
-"match_name": "Philippines vs Singapore",
-"event_name": "Thailand T20I Invitational 2026",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-"team_1": "Philippines",
-"team_2": "Singapore",
-"status": "UPCOMING",
-"startTime": "12:00:00 PM 20-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251655,
-"title": "Vedanta Royal vs Bhagwanpur Heroes (Haridwar T20 League 2026)",
-"match_name": "Vedanta Royal vs Bhagwanpur Heroes",
-"event_name": "Haridwar T20 League 2026",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251655_53191_VER_BHW_FC-Web.png",
-"team_1": "Vedanta Royal",
-"team_2": "Bhagwanpur Heroes",
-"status": "UPCOMING",
-"startTime": "01:00:00 PM 20-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251113,
-"title": "Royal Oman Stallions vs Majees Titans (Oman D20 2026)",
-"match_name": "Royal Oman Stallions vs Majees Titans",
-"event_name": "Oman D20 2026",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251091_53163_ROS_MAT_fc-web.jpg",
-"team_1": "Royal Oman Stallions",
-"team_2": "Majees Titans",
-"status": "UPCOMING",
-"startTime": "04:00:00 PM 20-12-2026"
 },
 {
 "event_category": "Cricket",
@@ -167,6 +107,18 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "startTime": "08:45:00 PM 20-12-2026"
 },
 {
+"event_category": "Cricket",
+"match_id": 4251274,
+"title": "Melbourne Stars vs Brisbane Heat (Big Bash League, 2026-27)",
+"match_name": "Melbourne Stars vs Brisbane Heat",
+"event_name": "Big Bash League, 2026-27",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251274_53175_STA_HEA_fc-web_1797426126285.jpg",
+"team_1": "Melbourne Stars",
+"team_2": "Brisbane Heat",
+"status": "UPCOMING",
+"startTime": "01:45:00 PM 21-12-2026"
+},
+{
 "event_category": "Football",
 "match_id": 4247734,
 "title": "Getafe CF vs Levante (LALIGA 2026-27)",
@@ -225,6 +177,30 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Netherlands",
 "status": "UPCOMING",
 "startTime": "01:00:00 AM 21-12-2026"
+},
+{
+"event_category": "Cricket",
+"match_id": 4251200,
+"title": "Canada vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+"match_name": "Canada vs Uganda",
+"event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-Web.png",
+"team_1": "Canada",
+"team_2": "Uganda",
+"status": "UPCOMING",
+"startTime": "08:45:00 AM 21-12-2026"
+},
+{
+"event_category": "Cricket",
+"match_id": 4251201,
+"title": "Nepal vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+"match_name": "Nepal vs Kuwait",
+"event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251201_53172_NEP_KUW_FC-Web.png",
+"team_1": "Nepal",
+"team_2": "Kuwait",
+"status": "UPCOMING",
+"startTime": "08:45:00 AM 21-12-2026"
 },
 {
 "event_category": "Football",
@@ -324,42 +300,6 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 },
 {
 "event_category": "Cricket",
-"match_id": 4251200,
-"title": "Canada vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-"match_name": "Canada vs Uganda",
-"event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-Web.png",
-"team_1": "Canada",
-"team_2": "Uganda",
-"status": "UPCOMING",
-"startTime": "08:45:00 AM 21-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251201,
-"title": "Nepal vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-"match_name": "Nepal vs Kuwait",
-"event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251201_53172_NEP_KUW_FC-Web.png",
-"team_1": "Nepal",
-"team_2": "Kuwait",
-"status": "UPCOMING",
-"startTime": "08:45:00 AM 21-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251274,
-"title": "Melbourne Stars vs Brisbane Heat (Big Bash League, 2026-27)",
-"match_name": "Melbourne Stars vs Brisbane Heat",
-"event_name": "Big Bash League, 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251274_53175_STA_HEA_fc-web_1797426126285.jpg",
-"team_1": "Melbourne Stars",
-"team_2": "Brisbane Heat",
-"status": "UPCOMING",
-"startTime": "01:45:00 PM 21-12-2026"
-},
-{
-"event_category": "Cricket",
 "match_id": 4251684,
 "title": "TBC vs TBC (Thailand T20I Invitational 2026)",
 "match_name": "TBC vs TBC",
@@ -383,16 +323,16 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "startTime": "01:00:00 PM 21-12-2026"
 },
 {
-"event_category": "Football",
-"match_id": 4249878,
-"title": "Adelaide United vs Newcastle Jets (A-League 2026-27)",
-"match_name": "Adelaide United vs Newcastle Jets",
-"event_name": "A-League 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4249878_53101_ADL_NJ_fc-Web_1792223293201.jpg",
-"team_1": "Adelaide United",
-"team_2": "Newcastle Jets",
+"event_category": "Cricket",
+"match_id": 4251658,
+"title": "Ganga Warriors vs Bhagwanpur Heroes (Haridwar T20 League 2026)",
+"match_name": "Ganga Warriors vs Bhagwanpur Heroes",
+"event_name": "Haridwar T20 League 2026",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251658_53191_GAW_BHW_FC-Web.png",
+"team_1": "Ganga Warriors",
+"team_2": "Bhagwanpur Heroes",
 "status": "UPCOMING",
-"startTime": "01:30:00 PM 20-12-2026"
+"startTime": "05:00:00 PM 21-12-2026"
 },
 {
 "event_category": "Hockey",
@@ -405,6 +345,42 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Belgium Women",
 "status": "UPCOMING",
 "startTime": "05:30:00 PM 20-12-2026"
+},
+{
+"event_category": "Football",
+"match_id": 4250884,
+"title": "Al-Nassr FC vs Al-Kholood Club (Saudi Super Cup 2026)",
+"match_name": "Al-Nassr FC vs Al-Kholood Club",
+"event_name": "Saudi Super Cup 2026",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/Al-Nassr-semi-webtv.png",
+"team_1": "Al-Nassr FC",
+"team_2": "Al-Kholood Club",
+"status": "UPCOMING",
+"startTime": "09:30:00 PM 20-12-2026"
+},
+{
+"event_category": "Hockey",
+"match_id": 4251435,
+"title": "Spain Women vs Netherlands Women (FIH Pro League Women's Season 8 2026)",
+"match_name": "Spain Women vs Netherlands Women",
+"event_name": "FIH Pro League Women's Season 8 2026",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251435_53183_SPA-W_NED-W_FC-WEB.jpg",
+"team_1": "Spain Women",
+"team_2": "Netherlands Women",
+"status": "UPCOMING",
+"startTime": "10:30:00 PM 20-12-2026"
+},
+{
+"event_category": "Golf",
+"match_id": 4250622,
+"title": "NY vs ATL vs Palm Beach Gardens, FL (WTGL 2026)",
+"match_name": "NY vs ATL",
+"event_name": "WTGL 2026",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
+"team_1": "NY vs ATL",
+"team_2": "Palm Beach Gardens, FL",
+"status": "UPCOMING",
+"startTime": "11:30:00 PM 20-12-2026"
 }
 ]
 }
