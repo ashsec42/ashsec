@@ -8,7 +8,7 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 {
 "name": "Fancode Live Matches Data in Json",
 "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-"last update time": "05:09:52 AM 27-12-2026",
+"last update time": "08:13:16 AM 27-12-2026",
 "matches": [
 {
 "event_category": "Cricket",
@@ -47,6 +47,18 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "startTime": "09:30:00 PM 27-12-2026"
 },
 {
+"event_category": "Cricket",
+"match_id": 4251281,
+"title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
+"match_name": "Brisbane Heat vs Adelaide Strikers",
+"event_name": "Big Bash League, 2026-27",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-web_1797426126262.jpg",
+"team_1": "Brisbane Heat",
+"team_2": "Adelaide Strikers",
+"status": "UPCOMING",
+"startTime": "01:45:00 PM 28-12-2026"
+},
+{
 "event_category": "Football",
 "match_id": 4249881,
 "title": "Melbourne City vs Auckland (A-League 2026-27)",
@@ -69,18 +81,6 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Central Coast Mariners",
 "status": "UPCOMING",
 "startTime": "02:30:00 PM 27-12-2026"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251281,
-"title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
-"match_name": "Brisbane Heat vs Adelaide Strikers",
-"event_name": "Big Bash League, 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-web_1797426126262.jpg",
-"team_1": "Brisbane Heat",
-"team_2": "Adelaide Strikers",
-"status": "UPCOMING",
-"startTime": "01:45:00 PM 28-12-2026"
 },
 {
 "event_category": "Cricket",
@@ -107,18 +107,6 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "startTime": "11:30:00 PM 27-12-2026"
 },
 {
-"event_category": "Golf",
-"match_id": 4251247,
-"title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
-"match_name": "JUP vs LA",
-"event_name": "TGL Season 3",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
-"team_1": "JUP vs LA",
-"team_2": "SoFi Center, Florida",
-"status": "UPCOMING",
-"startTime": "01:30:00 AM 28-12-2026"
-},
-{
 "event_category": "Cricket",
 "match_id": 4251692,
 "title": "Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27)",
@@ -129,6 +117,18 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Seven Rings",
 "status": "UPCOMING",
 "startTime": "05:30:00 PM 28-12-2026"
+},
+{
+"event_category": "Golf",
+"match_id": 4251247,
+"title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
+"match_name": "JUP vs LA",
+"event_name": "TGL Season 3",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
+"team_1": "JUP vs LA",
+"team_2": "SoFi Center, Florida",
+"status": "UPCOMING",
+"startTime": "01:30:00 AM 28-12-2026"
 },
 {
 "event_category": "Football",
