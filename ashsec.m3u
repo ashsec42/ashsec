@@ -8,20 +8,8 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 {
 "name": "Fancode Live Matches Data in Json",
 "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-"last update time": "05:49:12 AM 01-01-2027",
+"last update time": "12:56:39 PM 01-01-2027",
 "matches": [
-{
-"event_category": "Cricket",
-"match_id": 4251285,
-"title": "Melbourne Renegades vs Sydney Sixers (Big Bash League, 2026-27)",
-"match_name": "Melbourne Renegades vs Sydney Sixers",
-"event_name": "Big Bash League, 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-web_1797426126522.jpg",
-"team_1": "Melbourne Renegades",
-"team_2": "Sydney Sixers",
-"status": "UPCOMING",
-"startTime": "10:30:00 AM 01-01-2027"
-},
 {
 "event_category": "Cricket",
 "match_id": 4251286,
@@ -119,6 +107,18 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "startTime": "11:00:00 PM 01-01-2027"
 },
 {
+"event_category": "Cricket",
+"match_id": 4251287,
+"title": "Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27)",
+"match_name": "Sydney Thunder vs Perth Scorchers",
+"event_name": "Big Bash League, 2026-27",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-web_1797426127829.jpg",
+"team_1": "Sydney Thunder",
+"team_2": "Perth Scorchers",
+"status": "UPCOMING",
+"startTime": "01:45:00 PM 02-01-2027"
+},
+{
 "event_category": "Football",
 "match_id": 4250004,
 "title": "Accrington Stanley vs Shrewsbury Town (League Two 2026-27)",
@@ -132,18 +132,6 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 },
 {
 "event_category": "Football",
-"match_id": 4249887,
-"title": "Auckland vs Adelaide United (A-League 2026-27)",
-"match_name": "Auckland vs Adelaide United",
-"event_name": "A-League 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg",
-"team_1": "Auckland",
-"team_2": "Adelaide United",
-"status": "UPCOMING",
-"startTime": "09:30:00 AM 01-01-2027"
-},
-{
-"event_category": "Football",
 "match_id": 4249888,
 "title": "Western Sydney Wanderers vs Macarthur (A-League 2026-27)",
 "match_name": "Western Sydney Wanderers vs Macarthur",
@@ -153,18 +141,6 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Macarthur",
 "status": "UPCOMING",
 "startTime": "01:30:00 PM 01-01-2027"
-},
-{
-"event_category": "Cricket",
-"match_id": 4251287,
-"title": "Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27)",
-"match_name": "Sydney Thunder vs Perth Scorchers",
-"event_name": "Big Bash League, 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-web_1797426127829.jpg",
-"team_1": "Sydney Thunder",
-"team_2": "Perth Scorchers",
-"status": "UPCOMING",
-"startTime": "01:45:00 PM 02-01-2027"
 },
 {
 "event_category": "Football",
@@ -192,18 +168,6 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 },
 {
 "event_category": "Football",
-"match_id": 4249890,
-"title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
-"match_name": "Sydney FC vs Brisbane Roar",
-"event_name": "A-League 2026-27",
-"src": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
-"team_1": "Sydney FC",
-"team_2": "Brisbane Roar",
-"status": "UPCOMING",
-"startTime": "02:15:00 PM 02-01-2027"
-},
-{
-"event_category": "Football",
 "match_id": 4251011,
 "title": "Diriyah vs Al-Shabab FC (Roshn Saudi League 2026-2027)",
 "match_name": "Diriyah vs Al-Shabab FC",
@@ -213,6 +177,18 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Al-Shabab FC",
 "status": "UPCOMING",
 "startTime": "08:25:00 PM 02-01-2027"
+},
+{
+"event_category": "Football",
+"match_id": 4249890,
+"title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
+"match_name": "Sydney FC vs Brisbane Roar",
+"event_name": "A-League 2026-27",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
+"team_1": "Sydney FC",
+"team_2": "Brisbane Roar",
+"status": "UPCOMING",
+"startTime": "02:15:00 PM 02-01-2027"
 },
 {
 "event_category": "Football",
@@ -477,6 +453,18 @@ https://primetvgoa.rixcast.com/primegoa.m3u8
 "team_2": "Brisbane Heat",
 "status": "UPCOMING",
 "startTime": "03:45:00 PM 04-01-2027"
+},
+{
+"event_category": "Tennis",
+"match_id": 4251720,
+"title": "ATP 250 - Brisbane International Presented by ANZ 2027 vs Brisbane (ATP 250 - Brisbane 2027)",
+"match_name": "ATP 250 - Brisbane International Presented by ANZ 2027",
+"event_name": "ATP 250 - Brisbane 2027",
+"src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-250---Brisbane-2027-old-.png",
+"team_1": "ATP 250 - Brisbane International Presented by ANZ 2027",
+"team_2": "Brisbane",
+"status": "UPCOMING",
+"startTime": "03:00:00 PM 04-01-2027"
 }
 ]
 }
